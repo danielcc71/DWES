@@ -90,6 +90,5 @@ public function __destruct(){
 
 }
 
-$libro1 = new libro("El último deseo","296","123467","Andzrej Sapkowski","Salvat","2006","Aventura/Fantasía");
-
+$libro1 = new libro("La sombra del viento","576","9788408172178","Carlos Ruiz Zafón","Planeta","2001","Misterio/Novela");
 ?>
